@@ -3,21 +3,12 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+The+Fool;AI-native+developer;Agentic+coding;Curious+about+what's+next" alt="Typing SVG" />
 
 <img src="https://img.shields.io/badge/AI-D97757?style=flat-square" /> <img src="https://img.shields.io/badge/Agents-7C3AED?style=flat-square" /> <img src="https://img.shields.io/badge/LLMs-2563EB?style=flat-square" /> <img src="https://img.shields.io/badge/World%20Models-059669?style=flat-square" />
-<br>
-<img src="https://img.shields.io/badge/Quantum%20Fields-1E1B4B?style=flat-square" /> <img src="https://img.shields.io/badge/Spacetime-312E81?style=flat-square" /> <img src="https://img.shields.io/badge/Tarot-4C1D95?style=flat-square" /> <img src="https://img.shields.io/badge/I%20Ching-3F3F46?style=flat-square" />
 
 </div>
 
 ### 👋 About
 
-AI-native developer who loves agentic coding.<br>Obsessed with technology and always curious about what's new, especially AI, agents, LLMs and world models.
-
-### 🜁 Beyond the Code
-
-Away from the keyboard, I keep asking what sits underneath everything.
-
-- **⚛️ Fundamental Physics:** quantum mechanics, quantum field theory and the nature of spacetime. The deeper I read, the more it looks like there are no particles at all, only fields.
-- **🔮 Metaphysics & Mysticism:** tarot, astrology and the I Ching. Old symbol systems that tried to map the same unknown, long before we had equations for it.
+AI-native developer who loves agentic coding.<br>Obsessed with technology and always curious about what's new, especially AI, agents, LLMs and world models.<br>Outside of code, quietly drawn to fundamental physics and metaphysics.
 
 ### 🛠️ Built With
 
