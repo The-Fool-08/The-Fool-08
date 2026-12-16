@@ -3,12 +3,23 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+The+Fool;AI-native+developer;Agentic+coding;Curious+about+what's+next" alt="Typing SVG" />
 
 <img src="https://img.shields.io/badge/AI-D97757?style=flat-square" /> <img src="https://img.shields.io/badge/Agents-7C3AED?style=flat-square" /> <img src="https://img.shields.io/badge/LLMs-2563EB?style=flat-square" /> <img src="https://img.shields.io/badge/World%20Models-059669?style=flat-square" />
+<br>
+<img src="https://img.shields.io/badge/Quantum%20Fields-1E1B4B?style=flat-square" /> <img src="https://img.shields.io/badge/Spacetime-312E81?style=flat-square" /> <img src="https://img.shields.io/badge/Tarot-4C1D95?style=flat-square" /> <img src="https://img.shields.io/badge/I%20Ching-3F3F46?style=flat-square" />
+
+<sub><i>All is field. The field is all.</i> · 万物皆场，场即万物</sub>
 
 </div>
 
 ### 👋 About
 
 AI-native developer who loves agentic coding.<br>Obsessed with technology and always curious about what's new, especially AI, agents, LLMs and world models.
+
+### 🜁 Beyond the Code
+
+Away from the keyboard, I keep asking what sits underneath everything.
+
+- **⚛️ Fundamental Physics:** quantum mechanics, quantum field theory and the nature of spacetime. The deeper I read, the more it looks like there are no particles at all, only fields.
+- **🔮 Metaphysics & Mysticism:** tarot, astrology and the I Ching. Old symbol systems that tried to map the same unknown, long before we had equations for it.
 
 ### 🛠️ Built With
 
@@ -29,3 +40,9 @@ AI-native developer who loves agentic coding.<br>Obsessed with technology and al
 
 **Tools & Infra**<br>
 <a href="https://git-scm.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark"><img src="https://skillicons.dev/icons?i=git&theme=light" width="44" height="44" alt="Git" title="Git" /></picture></a>&nbsp;<a href="https://github.com/features/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions&theme=dark"><img src="https://skillicons.dev/icons?i=githubactions&theme=light" width="44" height="44" alt="GitHub Actions" title="GitHub Actions" /></picture></a>&nbsp;<a href="https://www.kernel.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux&theme=dark"><img src="https://skillicons.dev/icons?i=linux&theme=light" width="44" height="44" alt="Linux" title="Linux" /></picture></a>&nbsp;<a href="https://www.cloudflare.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare&theme=dark"><img src="https://skillicons.dev/icons?i=cloudflare&theme=light" width="44" height="44" alt="Cloudflare" title="Cloudflare" /></picture></a>&nbsp;<a href="https://www.jetbrains.com/idea/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea&theme=dark"><img src="https://skillicons.dev/icons?i=idea&theme=light" width="44" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA" /></picture></a>&nbsp;<a href="https://code.visualstudio.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark"><img src="https://skillicons.dev/icons?i=vscode&theme=light" width="44" height="44" alt="VS Code" title="VS Code" /></picture></a>&nbsp;<a href="https://www.postman.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman&theme=dark"><img src="https://skillicons.dev/icons?i=postman&theme=light" width="44" height="44" alt="Postman" title="Postman" /></picture></a>&nbsp;<a href="https://www.notion.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=notion&theme=dark"><img src="https://skillicons.dev/icons?i=notion&theme=light" width="44" height="44" alt="Notion" title="Notion" /></picture></a>&nbsp;<a href="https://obsidian.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=obsidian&theme=dark"><img src="https://skillicons.dev/icons?i=obsidian&theme=light" width="44" height="44" alt="Obsidian" title="Obsidian" /></picture></a>&nbsp;<a href="https://www.zotero.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/zotero.svg"><img src="assets/icons/zotero-light.svg" width="44" height="44" alt="Zotero" title="Zotero" /></picture></a>&nbsp;<a href="https://typst.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/typst.svg"><img src="assets/icons/typst-light.svg" width="44" height="44" alt="Typst" title="Typst" /></picture></a>
+
+<br>
+
+<div align="center">
+<sub>🃏 <b>0 · The Fool</b> · the card before all the others, one step off the edge, into the unknown.</sub>
+</div>
