@@ -6,8 +6,6 @@
 <br>
 <img src="https://img.shields.io/badge/Quantum%20Fields-1E1B4B?style=flat-square" /> <img src="https://img.shields.io/badge/Spacetime-312E81?style=flat-square" /> <img src="https://img.shields.io/badge/Tarot-4C1D95?style=flat-square" /> <img src="https://img.shields.io/badge/I%20Ching-3F3F46?style=flat-square" />
 
-<sub><i>All is field. The field is all.</i> · 万物皆场，场即万物</sub>
-
 </div>
 
 ### 👋 About
